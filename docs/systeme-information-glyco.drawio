@@ -1,0 +1,111 @@
+<mxfile host="app.diagrams.net" modified="2026-06-28T00:00:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="systeme-information-glyco" name="Système d'information GlycO">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="Syst&#232;me d'information - GLYCO" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=22;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="335" y="25" width="430" height="35" as="geometry" />
+        </mxCell>
+
+        <mxCell id="system-boundary" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#555555;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="150" y="75" width="880" height="780" as="geometry" />
+        </mxCell>
+
+        <!-- Acteurs -->
+        <mxCell id="actor-user" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="45" y="205" width="50" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="label-user" value="Utilisateur" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="10" y="180" width="120" height="25" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actor-admin" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="45" y="665" width="50" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="label-admin" value="Administrateur" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;fontSize=14;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="0" y="640" width="140" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- Cas d'utilisation -->
+        <mxCell id="uc-edit-measure" value="Modifier une mesure glyc&#233;mique" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="330" y="130" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-delete-measure" value="Supprimer une mesure glyc&#233;mique" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="650" y="130" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-add-measure" value="Ajouter une mesure glyc&#233;mique" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="275" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-assistant" value="Interagir avec l'assistant nutritionnel" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="390" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-profile" value="Modifier son profil" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="500" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-trends" value="Visualiser les tendances glyc&#233;miques" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="610" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-history" value="Consulter l'historique des mesures" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="720" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-users" value="G&#233;rer les utilisateurs" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#666666;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="365" y="805" width="250" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="uc-auth" value="S'authentifier" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#666666;strokeWidth=1.6;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="780" y="390" width="210" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Associations principales -->
+        <mxCell id="edge-user-add" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#666666;strokeWidth=1.5;exitX=1;exitY=0.45;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor-user" target="uc-add-measure">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-assistant" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#666666;strokeWidth=1.5;exitX=1;exitY=0.6;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor-user" target="uc-assistant">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-profile" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#666666;strokeWidth=1.5;exitX=1;exitY=0.75;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor-user" target="uc-profile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-trends" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#666666;strokeWidth=1.5;exitX=1;exitY=0.9;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor-user" target="uc-trends">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-user-history" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#666666;strokeWidth=1.5;exitX=1;exitY=0.95;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor-user" target="uc-history">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-users" value="" style="edgeStyle=none;html=1;endArrow=none;strokeColor=#666666;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="actor-admin" target="uc-users">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Relations include / extend -->
+        <mxCell id="rel-edit-add" value="&#171;extend&#187;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#777777;strokeWidth=1.3;fontSize=10;" edge="1" parent="1" source="uc-add-measure" target="uc-edit-measure">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-delete-add" value="&#171;extend&#187;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#777777;strokeWidth=1.3;fontSize=10;" edge="1" parent="1" source="uc-add-measure" target="uc-delete-measure">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-add-auth" value="&#171;include&#187;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#777777;strokeWidth=1.3;fontSize=10;" edge="1" parent="1" source="uc-add-measure" target="uc-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-assistant-auth" value="&#171;include&#187;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#777777;strokeWidth=1.3;fontSize=10;" edge="1" parent="1" source="uc-assistant" target="uc-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-profile-auth" value="&#171;include&#187;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#777777;strokeWidth=1.3;fontSize=10;" edge="1" parent="1" source="uc-profile" target="uc-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-trends-auth" value="&#171;include&#187;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#777777;strokeWidth=1.3;fontSize=10;" edge="1" parent="1" source="uc-trends" target="uc-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-history-auth" value="&#171;include&#187;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#777777;strokeWidth=1.3;fontSize=10;" edge="1" parent="1" source="uc-history" target="uc-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-users-auth" value="&#171;include&#187;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#777777;strokeWidth=1.3;fontSize=10;" edge="1" parent="1" source="uc-users" target="uc-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-trends-history" value="&#171;extend&#187;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;endFill=0;strokeColor=#777777;strokeWidth=1.3;fontSize=10;" edge="1" parent="1" source="uc-trends" target="uc-history">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

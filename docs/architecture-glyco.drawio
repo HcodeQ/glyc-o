@@ -1,0 +1,170 @@
+<mxfile host="app.diagrams.net" modified="2026-06-25T00:00:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="architecture-glyco" name="Architecture GlycO">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="780" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="title" value="Architecture du projet - GLYCO" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=20;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="320" y="20" width="460" height="30" as="geometry" />
+        </mxCell>
+
+        <!-- Acteurs -->
+        <mxCell id="actor-patient" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="180" y="65" width="50" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="label-patient" value="Patient&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;WhatsApp / OTP&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="140" y="145" width="130" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actor-medecin" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="520" y="65" width="50" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="label-medecin" value="M&#233;decin&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Dashboard web&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="480" y="145" width="130" height="40" as="geometry" />
+        </mxCell>
+
+        <mxCell id="actor-admin" value="" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="760" y="65" width="50" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="label-admin" value="Administrateur&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Validation&lt;/font&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="710" y="145" width="150" height="40" as="geometry" />
+        </mxCell>
+
+        <!-- Plateforme -->
+        <mxCell id="platform" value="" style="rounded=1;whiteSpace=wrap;html=1;arcSize=3;fillColor=#fbfbfb;strokeColor=#555555;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="40" y="220" width="1020" height="480" as="geometry" />
+        </mxCell>
+        <mxCell id="platform-title" value="Plateforme GlycO - suivi diab&#232;te et alertes" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=13" vertex="1" parent="1">
+          <mxGeometry x="390" y="232" width="320" height="24" as="geometry" />
+        </mxCell>
+
+        <!-- Zones principales -->
+        <mxCell id="patient-zone" value="Espace Patient" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=32;fillColor=#fbfbfb;strokeColor=#555555;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="285" width="300" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="web-zone" value="Application Web Next.js" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=32;fillColor=#fbfbfb;strokeColor=#555555;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="420" y="285" width="500" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="server-zone" value="Traitements serveur et agent" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=32;fillColor=#fbfbfb;strokeColor=#555555;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="70" y="515" width="430" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="data-zone" value="Donn&#233;es Supabase" style="swimlane;html=1;rounded=1;whiteSpace=wrap;startSize=32;fillColor=#fbfbfb;strokeColor=#555555;strokeWidth=2;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="515" width="350" height="155" as="geometry" />
+        </mxCell>
+
+        <!-- Espace patient -->
+        <mxCell id="patient-send" value="Envoyer donn&#233;es&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;texte / image / vocal&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff8f0;strokeColor=#c47b24;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="95" y="340" width="125" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-confirm" value="Confirmer&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;valeur extraite&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff8f0;strokeColor=#c47b24;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="340" width="105" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-trends" value="Tendances" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#777777;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="95" y="405" width="125" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="patient-pharmacies" value="Pharmacies" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#777777;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="240" y="405" width="105" height="28" as="geometry" />
+        </mxCell>
+
+        <!-- Web -->
+        <mxCell id="web-login" value="Connexion&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Supabase Auth&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5fbff;strokeColor=#5d86a8;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="340" width="125" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="web-dashboard" value="Dashboard&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;alertes / KPI&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5fbff;strokeColor=#5d86a8;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="605" y="340" width="125" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="web-patients" value="Patients&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;historique / notes&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5fbff;strokeColor=#5d86a8;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="340" width="125" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="web-assistant" value="Assistant&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;escalade m&#233;decin&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5fbff;strokeColor=#5d86a8;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="450" y="405" width="125" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="web-admin" value="Admin&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;v&#233;rification&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5fbff;strokeColor=#5d86a8;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="605" y="405" width="125" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="web-realtime" value="Realtime&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;alertes live&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5fbff;strokeColor=#5d86a8;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="760" y="405" width="125" height="48" as="geometry" />
+        </mxCell>
+
+        <!-- Serveur -->
+        <mxCell id="server-webhook" value="Webhook&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Twilio&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff8f0;strokeColor=#c47b24;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="100" y="570" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="server-agent" value="Agent&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;collecte&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff8f0;strokeColor=#c47b24;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="245" y="570" width="120" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="server-rules" value="R&#232;gles&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;alertes&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff8f0;strokeColor=#c47b24;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="390" y="570" width="80" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="server-mistral" value="Mistral / Pixtral" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9f7ff;strokeColor=#8b78b8;strokeWidth=1.7;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="100" y="635" width="120" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="server-whisper" value="Whisper" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9f7ff;strokeColor=#8b78b8;strokeWidth=1.7;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="245" y="635" width="120" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="server-verify" value="OTP Verify" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f9f7ff;strokeColor=#8b78b8;strokeWidth=1.7;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="390" y="635" width="80" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- Donnees -->
+        <mxCell id="data-auth" value="Auth + RLS&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;r&#244;les&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f6fff7;strokeColor=#6b9b73;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="600" y="570" width="125" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="data-postgres" value="Postgres&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;patients, mesures&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f6fff7;strokeColor=#6b9b73;strokeWidth=1.7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="765" y="570" width="125" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="data-storage" value="Storage" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f6fff7;strokeColor=#6b9b73;strokeWidth=1.7;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="600" y="635" width="125" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="data-realtime" value="Realtime" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f6fff7;strokeColor=#6b9b73;strokeWidth=1.7;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="765" y="635" width="125" height="25" as="geometry" />
+        </mxCell>
+
+        <!-- Connecteurs acteurs -->
+        <mxCell id="edge-patient-zone" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#565656;strokeWidth=1.8;entryX=0.5;entryY=0;exitX=0.5;exitY=1;" edge="1" parent="1" source="actor-patient" target="patient-zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-medecin-web" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#565656;strokeWidth=1.8;entryX=0.25;entryY=0;exitX=0.5;exitY=1;" edge="1" parent="1" source="actor-medecin" target="web-zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-admin-web" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#565656;strokeWidth=1.8;entryX=0.72;entryY=0;exitX=0.5;exitY=1;" edge="1" parent="1" source="actor-admin" target="web-zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Connecteurs fonctionnels -->
+        <mxCell id="edge-patient-server" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#777777;strokeWidth=1.5;entryX=0.2;entryY=0;exitX=0.5;exitY=1;" edge="1" parent="1" source="patient-zone" target="server-zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-webhook-agent" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#777777;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="server-webhook" target="server-agent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-agent-rules" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#777777;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="server-agent" target="server-rules">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-rules-data" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#777777;strokeWidth=1.5;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" edge="1" parent="1" source="server-rules" target="data-auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-web-data" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#777777;strokeWidth=1.5;entryX=0.3;entryY=0;exitX=0.5;exitY=1;" edge="1" parent="1" source="web-zone" target="data-zone">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Aides externes -->
+        <mxCell id="edge-mistral-webhook" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#8b78b8;strokeWidth=1.3;entryX=0.5;entryY=1;exitX=0.5;exitY=0;" edge="1" parent="1" source="server-mistral" target="server-webhook">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-whisper-agent" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#8b78b8;strokeWidth=1.3;entryX=0.5;entryY=1;exitX=0.5;exitY=0;" edge="1" parent="1" source="server-whisper" target="server-agent">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-verify-rules" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeColor=#8b78b8;strokeWidth=1.3;entryX=0.5;entryY=1;exitX=0.5;exitY=0;" edge="1" parent="1" source="server-verify" target="server-rules">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+
+        <!-- Modele de donnees -->
+        <mxCell id="data-model" value="&lt;b&gt;Mod&#232;le de donn&#233;es principal&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;profile -&amp;gt; medecin -&amp;gt; patient -&amp;gt; session_whatsapp -&amp;gt; message / mesure_glycemie / repas / activite_physique | alerte | note_medecin | pharmacie&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#777777;strokeWidth=1.5;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="110" y="720" width="880" height="42" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

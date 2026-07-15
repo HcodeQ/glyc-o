@@ -1,0 +1,178 @@
+@startuml
+skinparam classAttributeIconSize 0
+skinparam shadowing false
+skinparam monochrome true
+
+class Profile {
+  id : UUID
+  role : role_profil
+  email : text
+  created_at : DateTime
+  --
+  seConnecter()
+}
+
+class Medecin {
+  id : UUID
+  nom : text
+  prenom : text
+  telephone : text
+  specialite : text
+  piece_identite_url : text
+  statut_verification : statut_verification
+  created_at : DateTime
+  --
+  ajouterPatient()
+  consulterDossierPatient()
+  traiterAlerte()
+  ajouterNote()
+}
+
+class Patient {
+  id : UUID
+  telephone : text
+  nom : text
+  prenom : text
+  date_naissance : Date
+  sexe : text
+  type_diabete : text
+  otp_valide : boolean
+  consentement : boolean
+  consentement_le : DateTime
+  created_at : DateTime
+  --
+  validerOtp()
+  envoyerMessageWhatsApp()
+}
+
+class SessionWhatsapp {
+  id : UUID
+  date : Date
+  resume : text
+  statut : statut_session
+  created_at : DateTime
+  --
+  ouvrirSession()
+  terminerSession()
+}
+
+class Message {
+  id : UUID
+  expediteur : expediteur_message
+  type : type_message
+  contenu : text
+  media_url : text
+  transcription : text
+  created_at : DateTime
+  --
+  journaliser()
+}
+
+class MesureGlycemie {
+  id : UUID
+  valeur : decimal
+  unite : text
+  moment : moment_glycemie
+  date_mesure : DateTime
+  source : source_donnee
+  confirmee : boolean
+  created_at : DateTime
+  --
+  confirmer()
+}
+
+class Repas {
+  id : UUID
+  moment : moment_repas
+  description : text
+  date : Date
+  source : source_donnee
+  created_at : DateTime
+  --
+  enregistrer()
+}
+
+class ActivitePhysique {
+  id : UUID
+  type : text
+  duree_min : int
+  date : Date
+  source : source_donnee
+  created_at : DateTime
+  --
+  enregistrer()
+}
+
+class Alerte {
+  id : UUID
+  type : type_alerte
+  niveau : niveau_alerte
+  message : text
+  statut : statut_alerte
+  created_at : DateTime
+  --
+  marquerVue()
+  marquerTraitee()
+}
+
+class NoteMedecin {
+  id : UUID
+  contenu : text
+  created_at : DateTime
+  --
+  ajouter()
+}
+
+class Pharmacie {
+  id : UUID
+  nom : text
+  quartier : text
+  latitude : double
+  longitude : double
+  telephone : text
+  de_garde : boolean
+  garde_debut : DateTime
+  garde_fin : DateTime
+  --
+  rechercherProche()
+}
+
+class AgentConversationnel {
+  --
+  traiterMessage()
+  extraireDonnees()
+  genererReponse()
+  declencherAlerte()
+}
+
+Profile "1" -- "0..1" Medecin : posseder
+Profile "0..1" -- "0..*" Medecin : verifier
+Medecin "0..1" -- "0..*" Patient : suivre
+
+Patient "1" -- "0..*" SessionWhatsapp : ouvrir
+SessionWhatsapp "1" -- "0..*" Message : contenir
+Patient "1" -- "0..*" Message : envoyer
+
+Patient "1" -- "0..*" MesureGlycemie : enregistrer
+SessionWhatsapp "0..1" -- "0..*" MesureGlycemie : regrouper
+
+Patient "1" -- "0..*" Repas : declarer
+SessionWhatsapp "0..1" -- "0..*" Repas : regrouper
+
+Patient "1" -- "0..*" ActivitePhysique : declarer
+SessionWhatsapp "0..1" -- "0..*" ActivitePhysique : regrouper
+
+Patient "1" -- "0..*" Alerte : concerner
+Medecin "0..1" -- "0..*" Alerte : recevoir
+
+Patient "1" -- "0..*" NoteMedecin : concerner
+Medecin "1" -- "0..*" NoteMedecin : rediger
+
+AgentConversationnel ..> SessionWhatsapp : anime
+AgentConversationnel ..> Message : journalise
+AgentConversationnel ..> MesureGlycemie : cree
+AgentConversationnel ..> Repas : cree
+AgentConversationnel ..> ActivitePhysique : cree
+AgentConversationnel ..> Alerte : cree
+AgentConversationnel ..> Pharmacie : consulte
+@enduml

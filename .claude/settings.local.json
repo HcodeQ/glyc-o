@@ -2,7 +2,16 @@
   "permissions": {
     "allow": [
       "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(json.dumps\\(d.get\\(''''exports'''', {}\\), indent=2\\)\\)\")",
-      "Bash(pnpm prisma:*)"
+      "Bash(pnpm prisma:*)",
+      "Bash(pip install:*)",
+      "Bash(pnpm approve-builds:*)",
+      "Bash(pnpm add:*)",
+      "Bash(npx create-expo-app@latest . --template blank-typescript)",
+      "Bash(npx expo:*)",
+      "Bash(npm install:*)",
+      "Bash(adb devices:*)",
+      "Bash(\"C:/Users/abdel hz/AppData/Local/Android/Sdk/platform-tools/adb.exe\" devices)",
+      "Bash(cat frontend/.env*)"
     ]
   }
 }
